@@ -1,0 +1,184 @@
+{
+  "studio_name": "AI News Shorts Studio (Korean)",
+  "language": "ko",
+  "target_audience": "AI에 관심 있는 2030 일반인·직장인·대학생 (비개발자 친화)",
+  "agent_models": {
+    "history_manager": "flash_lite",
+    "scouts": "flash",
+    "editor_gate": "inherit",
+    "asset_hunter": "flash",
+    "scriptwriter": "inherit",
+    "production_builder": "inherit",
+    "qa_supervisor": "pro",
+    "publisher": "flash_lite"
+  },
+  "hierarchical_priority": [
+    {
+      "tier": 1,
+      "scout_id": "S1_bigtech_official",
+      "name": "빅테크 공식 대형 뉴스 (새 모델·벤치마크·핵심 이슈)",
+      "min_impact_score": 8.0,
+      "description": "엔비디아·구글·OpenAI·Anthropic·Meta·Apple 등 빅테크 새 모델 출시나 대형 이슈가 있으면 최우선. 새 모델 출시인 경우 공식 벤치마크 수치/비교 데이터를 반드시 함께 수집해 차트·게이지로 시각화."
+    },
+    {
+      "tier": 2,
+      "scout_id": "S2_ai_demos",
+      "name": "실제 데모 영상이 있는 핫한 AI (유용한 툴·로봇/기계·고스타 GitHub·영상/3D 모두 포함)",
+      "min_impact_score": 7.5,
+      "description": "Tier 1 대형 뉴스가 없을 때, 분야 불문(유용한 툴, 로봇·기계, GitHub 별 높은 오픈소스, 영상/3D) 실제 데모 영상(YouTube/X/공식 MP4)이 존재하는 핫한 AI 소재를 2순위로 선정."
+    },
+    {
+      "tier": 3,
+      "scout_id": "S3_practical_tools",
+      "name": "실생활·직장인 무료 AI 툴 (UI 목업형)",
+      "min_impact_score": 7.0,
+      "description": "Tier 1·2가 없을 때 직장인·대학생이 오늘 바로 써먹을 무료/신규 AI 툴 선정."
+    },
+    {
+      "tier": 4,
+      "scout_id": "S4_github_skills",
+      "name": "GitHub 오픈소스·스킬·무료 교재 (UI 목업형)",
+      "min_impact_score": 6.5,
+      "description": "위 3개가 잠잠할 때 @ai.antenna.kr 스타일의 핫한 오픈소스·스킬·무료 가이드 선정."
+    }
+  ],
+  "scout_swarm": [
+    {
+      "id": "S1_bigtech_official",
+      "tier": 1,
+      "role": "Scout S1 (BigTech & AI Labs Official)",
+      "scan_target": 12,
+      "return_top": 4,
+      "sources": [
+        "OpenAI Blog & Release Notes (openai.com/news)",
+        "Google DeepMind & Google AI / Workspace AI Updates (deepmind.google, blog.google)",
+        "Anthropic News & Safety Research (anthropic.com/news)",
+        "Meta AI (ai.meta.com), NVIDIA Newsroom, Apple ML, Microsoft AI / Copilot",
+        "xAI (x.ai/blog), Mistral AI, Perplexity, Hugging Face Model Cards",
+        "AI Security, Major Research Papers (arXiv/official labs), & Notable CEO/Researcher Interviews",
+        "TechCrunch AI, The Verge AI, VentureBeat AI, Reuters Tech (2차 보도 교차검증)"
+      ]
+    },
+    {
+      "id": "S2_ai_demos",
+      "tier": 2,
+      "role": "Scout S2 (Mind-Blowing AI Demos — Video, Robotics, 3D)",
+      "scan_target": 12,
+      "return_top": 4,
+      "sources": [
+        "Google DeepMind World Models & Robotics (Genie, Veo, ALOHA)",
+        "Boston Dynamics, Figure AI, Unitree Robotics, Tesla Optimus, 1X",
+        "Runway, OpenAI Sora, Kling AI, Luma Dream Machine, Pika, HeyGen",
+        "arXiv & Hugging Face Spaces with viral interactive demos",
+        "YouTube / X viral AI tech demo showcases"
+      ]
+    },
+    {
+      "id": "S3_practical_tools",
+      "tier": 3,
+      "role": "Scout S3 (Practical Everyday & Office AI Tools)",
+      "scan_target": 12,
+      "return_top": 4,
+      "sources": [
+        "Product Hunt AI Trending / Top of the Day",
+        "Hacker News Front Page & Show HN (AI tools & workflows)",
+        "There's An AI For That / FutureTools trending",
+        "Reddit r/artificial, r/ChatGPT, r/LocalLLaMA practical prompts & reproducible workflows (input -> steps -> output)",
+        "Official Help Docs & Feature Updates: Notion AI, NotebookLM, Google Workspace AI, Canva AI, Gamma, Perplexity"
+      ]
+    },
+    {
+      "id": "S4_github_skills",
+      "tier": 4,
+      "role": "Scout S4 (GitHub Trending, Open-Source & AI Skills)",
+      "scan_target": 12,
+      "return_top": 4,
+      "sources": [
+        "GitHub Trending Daily & Weekly (AI, LLM, Agent, MCP, Skills — check README, visual demo & license)",
+        "Claude Code / Codex / Antigravity / Cursor / MCP open-source skills & installable repos",
+        "Open-source free AI guides, visual agent UIs, local LLM runners (Ollama, LM Studio, vLLM)",
+        "Fast-rising repos with clear user utility, real visual demo, and clean license"
+      ]
+    }
+  ],
+  "paths": {
+    "history_file": "history.json",
+    "qa_rules_file": "toolkit/qa_rules.json",
+    "voice_preset_file": "templates/voice_preset.json",
+    "asset_hunter_script": "engine/asset_hunter.py",
+    "renderer_script": "engine/render_episode.py",
+    "ready_dir": "ready_to_upload",
+    "episodes_dir": "episodes"
+  },
+  "schedule": {
+    "daily_run_kst": "06:40",
+    "publish_kst": "07:30"
+  },
+  "notion_url": "https://aidailytrend.vercel.app/",
+  "dm_keyword": "트렌드",
+  "practical_tool_days_weekday": [1, 5],
+  "ending_templates_practical": {
+    "youtube_shorts": {
+      "tts": "방금 보여준 무료 설치 명령어랑 자동 세팅 파일은 채널 프로필 링크에 올려뒀어요. 매일 실전 AI 꿀팁 알려드릴 테니, 지금 구독하고 이 채널 저점매수하세요.",
+      "cta_banner": "⚡ 설치 명령어·.md 세팅 파일은 채널 프로필 링크에서 복붙 · 구독하고 저점매수하세요!",
+      "subtitles": [
+        "방금 보여준 <em>설치 명령어</em>랑",
+        "<em>자동 세팅 파일</em>은 프로필 링크에 올려뒀어요",
+        "매일 실전 <em>AI 꿀팁</em> 알려드릴 테니",
+        "지금 <em>구독</em>하고 이 채널 <em>저점매수</em>하세요!"
+      ]
+    },
+    "instagram_reels_warmup": {
+      "tts": "방금 보여준 무료 설치 명령어랑 자동 세팅 파일은 프로필 링크에 올려뒀어요. 매일 실전 AI 꿀팁 알려드릴 테니, 지금 팔로우하고 이 채널 저점매수하세요.",
+      "cta_banner": "⚡ 설치 명령어·.md 세팅 파일은 프로필 링크에서 복붙 · 팔로우하고 저점매수하세요!",
+      "subtitles": [
+        "방금 보여준 <em>설치 명령어</em>랑",
+        "<em>자동 세팅 파일</em>은 프로필 링크에 올려뒀어요",
+        "매일 실전 <em>AI 꿀팁</em> 알려드릴 테니",
+        "지금 <em>팔로우</em>하고 이 채널 <em>저점매수</em>하세요!"
+      ]
+    },
+    "instagram_reels_dm": {
+      "tts": "방금 보여준 무료 설치 명령어랑 자동 세팅 파일이 필요하면, 댓글에 트렌드라고 남겨 주세요. 지금 팔로우하고 이 채널 저점매수하세요.",
+      "cta_banner": "📩 댓글에 '트렌드' 남기면 .md 세팅 파일 DM 발송 · 팔로우하고 저점매수하세요!",
+      "subtitles": [
+        "방금 보여준 <em>설치 명령어</em>랑",
+        "<em>세팅 파일</em>은 댓글에 <em>'트렌드'</em> 남겨 주세요",
+        "지금 <em>팔로우</em>하고",
+        "이 채널 <em>저점매수</em>하세요!"
+      ]
+    }
+  },
+  "ending_templates": {
+    "youtube_shorts": {
+      "tts": "오늘 브리핑 원문이랑 AI 가이드는 채널 프로필 링크에 담아뒀어요. 매일 핵심 AI 소식 알려드릴 테니, 지금 구독하고 이 채널 저점매수하세요.",
+      "cta_banner": "📌 원문·가이드는 채널 프로필 링크 · 지금 구독하고 이 채널 저점매수하세요!",
+      "subtitles": [
+        "오늘 브리핑 원문이랑 <em>AI 가이드</em>는",
+        "<em>채널 프로필 링크</em>에 담아뒀어요",
+        "매일 핵심 <em>AI 소식</em> 알려드릴 테니",
+        "지금 <em>구독</em>하고 이 채널 <em>저점매수</em>하세요!"
+      ]
+    },
+    "instagram_reels_warmup": {
+      "tts": "오늘 브리핑 원문이랑 AI 가이드는 프로필 링크에 담아뒀어요. 매일 핵심 AI 소식 알려드릴 테니, 지금 팔로우하고 이 채널 저점매수하세요.",
+      "cta_banner": "📌 원문·가이드는 프로필 링크 · 지금 팔로우하고 이 채널 저점매수하세요!",
+      "subtitles": [
+        "오늘 브리핑 원문이랑 <em>AI 가이드</em>는",
+        "<em>프로필 링크</em>에 담아뒀어요",
+        "매일 핵심 <em>AI 소식</em> 알려드릴 테니",
+        "지금 <em>팔로우</em>하고 이 채널 <em>저점매수</em>하세요!"
+      ]
+    },
+    "instagram_reels_dm": {
+      "tts": "자세한 정리랑 실전 사용법 가이드 링크가 필요하면, 댓글에 트렌드라고 남겨 주세요. 지금 팔로우하고 이 채널 저점매수하세요.",
+      "cta_banner": "📩 댓글에 '트렌드' 남기면 가이드 DM 발송 · 팔로우하고 저점매수하세요!",
+      "subtitles": [
+        "자세한 정리랑 <em>가이드 링크</em>가 필요하면",
+        "댓글에 <em>'트렌드'</em>라고 남겨 주세요",
+        "지금 <em>팔로우</em>하고",
+        "이 채널 <em>저점매수</em>하세요!"
+      ]
+    }
+  }
+}

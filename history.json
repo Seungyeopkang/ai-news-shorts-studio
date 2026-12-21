@@ -1,0 +1,298 @@
+{
+  "last_episode_num": 21,
+  "episodes": [
+    {
+      "episode_id": "NEWS-001",
+      "date": "2026-11-30",
+      "tier": 1,
+      "topic": "엔비디아 젠슨 황 CEO 복귀",
+      "source_url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
+      "route": "A_demo_hybrid",
+      "qa_score": 9.0
+    },
+    {
+      "episode_id": "NEWS-002",
+      "date": "2026-11-30",
+      "tier": 1,
+      "topic": "구글 딥마인드 'Genie 4' 공개: 소리까지 실시간 생성되는 플레이 가능한 AI 3D 가상세계",
+      "source_url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+      "route": "A_demo_hybrid",
+      "qa_score": 6.5
+    },
+    {
+      "episode_id": "NEWS-003",
+      "date": "2026-12-01",
+      "tier": 1,
+      "topic": "구글 딥마인드 '제미나이 4' 4종 연달아 공개 — AI 코드 작성 비율 91.3% 급증과 수학 난제 6편 돌파",
+      "source_url": "https://blog.google/technology/google-deepmind/gemini-4-neon/",
+      "route": "A_demo_hybrid",
+      "qa_score": 9.2
+    },
+    {
+      "episode_id": "NEWS-004",
+      "date": "2026-12-02",
+      "tier": 2,
+      "topic": "테슬라·xAI '그록티무스(Groktimus)' 공개 — 화면만 보고 키보드·마우스로 디아블로 4 플레이하는 AI",
+      "carousel_topics": [
+        "OpenAI GPT-6.2 Astra / Sol",
+        "AWS 실용 AI 툴",
+        "OpenClaw 오픈소스 에이전트"
+      ],
+      "source_url": "https://www.basenor.com/blogs/news/tesla-and-spacex-unveil-groktimus-an-ai-that-plays-games-like-a-human",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.6
+    },
+    {
+      "episode_id": "NEWS-005",
+      "date": "2026-12-03",
+      "tier": 1,
+      "topic": "구글 'Gemini 4 Live' 공개: 0.39초 실시간 대화·먼저 말 거는 카메라 AI + 70개국어 동시통역 한국 우선 출시",
+      "carousel_topics": [
+        "OpenAI 공식 발표 챗GPT Plus에도 24시간 자율 비서 'Dots' 기본 포함",
+        "NVIDIA Newsroom 엔비디아·스페이스X, 우주 태양광 AI 슈퍼컴퓨터 공개",
+        "GitHub (17,000+ Stars) 월 구독료 없이 PC에서 숏츠 자동 편집하는 'AutoClip'"
+      ],
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "route": "A_demo_hybrid",
+      "qa_score": 9.3
+    },
+    {
+      "episode_id": "NEWS-006",
+      "date": "2026-12-04",
+      "tier": 1,
+      "topic": "메타, 스마트폰 없이 쓰는 다마고치 크기 포켓 AI 'Muse Charm' $299 출시",
+      "carousel_topics": [
+        "Google DeepMind 공식 블로그 구글 딥마인드, 내성 암세포 뚫는 오픈 AI 공개",
+        "Notion 공식 릴리즈 노트 노션, 화상회의 자동 녹취·할 일 변환 AI 출시",
+        "GitHub (deepbeepmeep/WanGP) 구독료 없이 내 PC로 AI 영상 만드는 'WanGP'"
+      ],
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBoOHai-EK8M0Ud41QJcMB0jMjX2Bxinnr45HJWnDbRu1GMQKIGzB61pMBlPyIzpO5WLSD_fr-kWqv5toEi--Pgsq6QaQKrIx5M8T72C8jZvCnacXPnTUOEXGpu-erIkhjHJCCf3fgO6kCnK9qewBCNBFOTVUNFWfUO5eXfl6Sf5zCLS_B0mwfrSVfVAs7bUkfowOP",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.2
+    },
+    {
+      "episode_id": "NEWS-007",
+      "date": "2026-12-05",
+      "tier": 2,
+      "topic": "구글 랩스 'Pillowfort' 공개 — 말과 동그라미 낙서만으로 2D·3D 게임 즉시 제작",
+      "carousel_topics": [
+        "Anthropic 공식 블로그 빅테크 8개사, 양자암호 긴급 전환 공동 성명",
+        "Anthropic 공식 고객센터 애플워치 클로드 공식 앱, 무료 플랜도 지원",
+        "GitHub (wrong-nebula/forma) 블렌더 없이 AI로 3D 만드는 1.7MB 오픈소스 'Forma'"
+      ],
+      "source_url": "https://labs.google/pillowfort",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.8
+    },
+    {
+      "episode_id": "NEWS-008",
+      "date": "2026-12-06",
+      "tier": 1,
+      "topic": "마이크로소프트, 말 한마디로 윈도우 내 PC에서 나만의 앱·대시보드 바로 만드는 'Copilot Code' 공개",
+      "carousel_topics": [
+        "Hugging Face 공식 모델 카드 알리바바 'Qwen4-35B-A3B' 오픈소스 공개",
+        "Canva 공식 뉴스룸 Canva Craft, 12장 레퍼런스 AI 디자인 출시",
+        "Tesla 2026 주주총회 공식 영상 테슬라, 옵티머스 연 100만 대 라인 구축 완료"
+      ],
+      "source_url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.8
+    },
+    {
+      "episode_id": "NEWS-009",
+      "date": "2026-12-07",
+      "tier": 2,
+      "topic": "알리바바, 사진 1장으로 중력·소리까지 반응하는 실시간 3D 월드 모델 'ABot-World-0.5' 오픈소스 공개",
+      "carousel_topics": [
+        "TechCrunch 보도 유튜브 100% AI 음악 구독 정산 제외",
+        "GitHub 공식 저장소 구독료 없는 AI 오피스 GenOffice",
+        "TechCrunch 보도 자율 AI 해커 막는 건 'GPU 요금 결제'"
+      ],
+      "source_url": "https://amap-cvlab.github.io/ABot-World/",
+      "route": "A_demo_hybrid",
+      "qa_score": 9.1
+    },
+    {
+      "episode_id": "NEWS-010",
+      "date": "2026-12-08",
+      "tier": 2,
+      "topic": "알리바바 4세대 영상 AI 'HappyWan(Wan 4.0)' 출시 — 사진·음성 70개 참조해 대사 포함 45초 한 번에 생성",
+      "carousel_topics": [
+        "Google 공식 블로그 구글 Pomelli 무료 홍보 영상 3종",
+        "GitHub (HKUDS) 배울 주제를 게임으로, Game-Anything",
+        "GitHub (xikhar) 말·사진으로 6초 픽셀아트, pixelcore"
+      ],
+      "source_url": "https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.5
+    },
+    {
+      "episode_id": "NEWS-011",
+      "date": "2026-12-09",
+      "tier": 1,
+      "topic": "구글 딥마인드 'Nano Banana 3' 공식 출시 — 포토샵 없이 이미지 레이어 자동 분리·원클릭 투명 PNG 누끼·최대 8K 정밀 편집",
+      "carousel_topics": [
+        "OpenAI 공식 연구 미래 학습 계산하는 AI 포착",
+        "Spirit AI 공식 블로그 커피 타고 냉장고 여는 로봇 AI",
+        "GitHub 트렌딩 (5.7만 스타) 일반 PC·SSD로 대형 AI 무료 실행"
+      ],
+      "source_url": "https://deepmind.google/models/nano-banana-3/",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.5
+    },
+    {
+      "episode_id": "NEWS-012",
+      "date": "2026-12-10",
+      "tier": 1,
+      "topic": "구글 워크스페이스 'Gemini Minis' 출시 — 전용 이메일·드라이브 갖고 팀원으로 일하는 AI 동료 에이전트",
+      "carousel_topics": [
+        "Niantic Spatial 공식 블로그 영상 1분→현실 3D 맵 'Vega'",
+        "Interoperable Context 공식 사이트 내 AI 지침 그대로 이사 '공동 표준'",
+        "GitHub (MIT 오픈소스) 로컬 AI 컨텍스트 8배 튜닝 'local-llm-tuner'"
+      ],
+      "source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.3
+    },
+    {
+      "episode_id": "NEWS-013",
+      "date": "2026-12-11",
+      "tier": 1,
+      "topic": "앤트로픽 '클로드 듀엣(Claude Duet)' 150개국 정식 출시 — 앱 꺼도 백그라운드로 일하고 아침 브리핑 먼저 보내는 Opus 5.5 비서",
+      "carousel_topics": [
+        "Black Forest Labs 공식 블로그 사진·음성 8개 참조, 4K 영상 'FLUX 3.1'",
+        "Google 공식 블로그 크롬 제미나이, 말로 만든 스킬 '자동 실행'",
+        "GitHub (AmphionTeam) 말 끊어도 0.08초 반응, 무료 음성 AI 'AmphionLive'"
+      ],
+      "source_url": "https://claude.com/resources/articles/claude-duet",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.3
+    },
+    {
+      "episode_id": "NEWS-014",
+      "date": "2026-12-13",
+      "tier": 1,
+      "topic": "OpenAI 'GPT-6.3 Astra' 공식 출시 — 영상·소리 통째로 이해하고 최대 24시간 혼자 일하는 플래그십 AI",
+      "carousel_topics": [
+        "Meta FAIR 공식 데모 뇌 MRI 30초로 보던 영화·대사 복원",
+        "Google 공식 블로그 제미나이 노트북, 환각 93% 줄고 웹 차단 추가",
+        "GitHub (stablyai/orca) 영상 멈추고 네모 쳐서 AI에게 수정 지시"
+      ],
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "route": "A_demo_hybrid",
+      "qa_score": 9.3
+    },
+    {
+      "episode_id": "NEWS-015",
+      "date": "2026-12-14",
+      "tier": 2,
+      "topic": "Zoox 공동창업자, 소비자 배달비 0원·바퀴 변신형 배달 로봇 'Roobot' 공개",
+      "carousel_topics": [
+        "Anthropic 공식 RSP 보고서 앤트로픽 'Model 7' 자가 연구 임계치 돌파로 훈련 연기",
+        "Canva 공식 뉴스룸 캔바 'Cora' 한 줄로 발표·웹·SNS 세트 무료 생성",
+        "GitHub (cloudflare/security-audit-skill) 클라우드플레어 8만 스타 무료 '보안 감사 AI 스킬'"
+      ],
+      "source_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.4
+    },
+    {
+      "episode_id": "NEWS-016",
+      "date": "2026-12-15",
+      "tier": 4,
+      "topic": "GitHub 트렌딩 (3.8만 스타) 클로드·커서·제미나이 토큰 소모를 99% 줄여주는 무료 로컬 압축 플러그인 'context-mode'",
+      "carousel_topics": [
+        "OpenAI 공식 발표 오픈AI, 화면 보며 26배 빠르게 클릭하는 'Skydive' 출시",
+        "Apple Newsroom 공식 발표 애플 iOS 27.3, 시리가 메일·사진 1,000개 한 번에 정리",
+        "Google Workspace 공식 블로그 구글 드라이브, AI HTML 보고서 1클릭 웹사이트 배포"
+      ],
+      "source_url": "https://github.com/mksglu/context-mode",
+      "route": "A_demo_hybrid",
+      "qa_score": 9.2
+    },
+    {
+      "episode_id": "NEWS-017",
+      "date": "2026-12-16",
+      "tier": 1,
+      "topic": "구글 딥마인드 'Lyria 4' 공식 출시 — 콧노래로 5분 완성곡 만들고 포토샵처럼 악기·가사만 골라 수정하는 AI 작곡 스튜디오",
+      "carousel_topics": [
+        "OpenAI 공식 블로그 OpenAI, AI 완전 자율 진화 중단 선언",
+        "PixVerse 공식 블로그 0.1초 단위 제어·60초 2K 'PixVerse V7'",
+        "GitHub (walidboulanouar/freefall) 말로 맥북 화면 클릭하는 무료 AI 'Freefall'"
+      ],
+      "source_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "route": "A_demo_hybrid",
+      "qa_score": 9.3
+    },
+    {
+      "episode_id": "NEWS-018",
+      "date": "2026-12-17",
+      "tier": 2,
+      "topic": "바이트댄스 'Seedance 2.6' 공식 공개 — 이연걸 쿵푸 액션도 안 흔들리는 4K·45초 영상 AI",
+      "carousel_topics": [
+        "VentureBeat 보도 48시간 만에 제로데이 100개 잡은 보안 AI",
+        "Anthropic 공식 보고서 AI가 직원 8배 되자 생긴 '잡무 폭주'",
+        "GitHub 공식 저장소 API 비용 0원, 130종 유튜브 설명 영상 AI 스킬"
+      ],
+      "source_url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.5
+    },
+    {
+      "episode_id": "NEWS-019",
+      "date": "2026-12-18",
+      "tier": 1,
+      "topic": "메타 'Muse Video 2 & Muse Image 2' 공식 출시 — 사진 20장 참조·대사/효과음 동시 30초 AI 영상, 인스타그램·왓츠앱 탑재",
+      "carousel_topics": [
+        "Physical Intelligence 공식 발표 낯선 주방서 7분 요리하는 로봇 AI 'π1'",
+        "Anthropic 공식 블로그 슬랙·지메일서 말로 바로 쓰는 클로드 'Quick Write'",
+        "GitHub (11만+ 스타, HeyGen) 말로 모션 영상 MP4 무료 제작 'HyperFrames'"
+      ],
+      "source_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.9
+    },
+    {
+      "episode_id": "NEWS-020",
+      "date": "2026-12-19",
+      "tier": 4,
+      "topic": "GitHub 27만 스타 무료 AI 비서 'Hermes Agent', v1.0.6 및 모바일 앱(iOS·Android) 동시 출시",
+      "carousel_topics": [
+        "OpenAI 공식 블로그 카메라·화면 보며 동시 대화 'GPT-Live-1.2'",
+        "Google 공식 블로그 토큰 40% 줄인 초고속 'Gemini Helium'",
+        "GitHub (fastrepl/anarlog) AI 봇 초대 없이 무료 회의록 'Anarlog'"
+      ],
+      "source_url": "https://github.com/NousResearch/hermes-agent",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.8
+    },
+    {
+      "episode_id": "NEWS-021",
+      "date": "2026-12-20",
+      "tier": 1,
+      "topic": "미라 무라티 Thinking Machines Lab, 실시간 화면·음성 동시 대화 및 백그라운드 작업 분기 AI 'Inkling Interaction' 공개",
+      "carousel_topics": [
+        "Anthropic 공식 발표 AI가 2달간 찾은 신약·유전자 가설 1억 달러 검증 지원",
+        "NVIDIA GEAR Lab 공식 페이지 카메라 눈만으로 계단 오르고 문 여는 엔비디아 휴머노이드 AI",
+        "GitHub (Leonxlnx/cinetic) 글 한 줄로 1080p60 홍보·숏폼 영상 뽑는 무료 AI 스킬"
+      ],
+      "source_url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "route": "A_demo_hybrid",
+      "qa_score": 7.1
+    },
+    {
+      "episode_id": "NEWS-022",
+      "date": "2026-12-21",
+      "tier": 1,
+      "topic": "메타, 맥북·PC 한 대로 돌리는 100만 토큰 영상·텍스트 AI 'Muse Glimmer 1.5' 무료 공개",
+      "carousel_topics": [
+        "딥마인드 AI 해석 팀장 사임 경고",
+        "애플, 사진 1장→맥북 3.2초 3D AI",
+        "API 0원 AI 검색 툴 'Agent-Reach'"
+      ],
+      "source_url": "https://dev.meta.ai/blog/muse-glimmer-1-5-pushing-the-frontier-of-local-agentic-models/",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.5
+    }
+  ]
+}

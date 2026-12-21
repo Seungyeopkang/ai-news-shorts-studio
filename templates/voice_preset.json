@@ -1,0 +1,10 @@
+{
+  "preset_id": "orus_clean_balanced_100",
+  "provider": "gemini-3.8-flash-tts",
+  "voice": "Orus",
+  "tempo": 1.0,
+  "hook_style": "Clean, crisp, natural Korean male voice. Straightforward, dry, and engaging — not overly hyped and not overly smooth or dramatic. Confident everyday tone like a smart 30s Korean tech colleague sharing a genuinely useful tip.",
+  "body_style": "Clean, crisp, natural Korean conversational tone. Clear diction, steady normal pace, dry and trustworthy, zero cheesiness or theatricality.",
+  "ending_style": "Clean, natural, friendly Korean closing question at normal conversational pace.",
+  "ffmpeg_filter": "silenceremove=start_periods=1:start_threshold=-44dB:stop_periods=-1:stop_duration=0.20:stop_threshold=-44dB,equalizer=f=120:width_type=h:width=90:g=2.0,equalizer=f=3000:width_type=h:width=1000:g=1.0,acompressor=threshold=-18dB:ratio=2.2:attack=10:release=100,alimiter=limit=0.95"
+}

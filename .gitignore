@@ -1,0 +1,44 @@
+# Secrets & OAuth Credentials (NEVER COMMIT)
+.env
+*.env
+uploader/credentials/
+*token*.json
+*secret*.json
+*credentials*.json
+
+# Heavy Media, Rendered Episodes & Runtime Artifacts
+episodes/
+ready_to_upload/
+golden_demo/
+template_preview/
+voice_test/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.srt
+
+# Separate Nested Git Repo (Web Guide Hub -> Seungyeopkang/ai.daily.trend)
+web_hub/
+
+# Local Branding, Benchmarks & Prototype Scratch Files
+branding/
+CHOI_THREADS_BENCHMARK.md
+engine/verify_3_fixes.py
+templates/render_mockups.py
+templates/render_v2_clean_blue.py
+templates/render_v3_sample.py
+orchestration/pinned_carousel_once.json
+
+# Python / OS / Editor
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db

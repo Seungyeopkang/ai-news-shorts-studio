@@ -1,0 +1,50 @@
+{
+  "version": "1.0-v3.3-golden",
+  "fact_integrity": {
+    "zero_hallucination": true,
+    "require_primary_source_url": true,
+    "forbid_stock_price_predictions": true,
+    "allow_verified_factual_market_impact_one_liner": true
+  },
+  "tone_and_script": {
+    "reference_style": "@ai.antenna.kr calm conversational Korean 해요체",
+    "chapter_count_range": [5, 7],
+    "target_duration_sec": [32, 52],
+    "subtitle_chunk_sec": [1.1, 2.0],
+    "subtitle_max_chars_per_chunk": 18,
+    "banned_ai_cliches": [
+      "미쳤습니다",
+      "혁명이 시작됐습니다",
+      "시대가 열렸습니다",
+      "충격적인 소식",
+      "난리가 났습니다",
+      "역대급",
+      "경악",
+      "잠깐, 이거"
+    ],
+    "require_comment_cta_at_end": true
+  },
+  "visual_v3_3_standard": {
+    "resolution": [1080, 1920],
+    "fps": 30,
+    "no_characters_or_mascots": true,
+    "no_top_right_date_label": true,
+    "no_top_left_demo_label": true,
+    "no_bottom_progress_bar": true,
+    "no_harsh_horizontal_divider_line": true,
+    "no_empty_outer_container_cards": true,
+    "cards_z_index_above_video_fade": true,
+    "video_starts_at_y0_with_seamless_top_bottom_fade": true,
+    "blueprint_grid_bg": "#E8EFFA",
+    "subtitle_size_px": 54,
+    "subtitle_bottom_px": 390,
+    "min_qa_score_to_pass": 7.5
+  },
+  "asset_cleanliness_grades": {
+    "S+": "무자막 + 전후 대비 또는 핵심 시연이 선명한 고화질 영상/사진 (최우선 사용)",
+    "S": "자막·워터마크 없는 깨끗한 공식 영상/사진/기사 캡처 (우선 사용)",
+    "S-": "앞/뒤 일부만 텍스트/인트로 포함 (자동 트림 후 사용)",
+    "A": "가장자리 소형 자막/로고 포함 (110~115% 크롭 후 사용)",
+    "B": "과도한 텍스트/워터마크/저해상도 (폐기 후 Route B UI 목업으로 폴백)"
+  }
+}

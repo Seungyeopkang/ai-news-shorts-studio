@@ -1,0 +1,49 @@
+{
+  "theme_id": "clean_blue_v3",
+  "name": "클린 토스/애플 테크형 (울트라 클린 + 우상단 날짜)",
+  "language": "ko",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "safe_zone": {
+    "top": 145,
+    "left": 64,
+    "right": 120,
+    "bottom": 350
+  },
+  "header": {
+    "style": "top_right_date_only",
+    "show_category_pill": false,
+    "show_divider_line": false,
+    "date_format_ko": "{month}월 {day}일",
+    "date_color": "#94A3B8",
+    "date_font_size": 24
+  },
+  "palette": {
+    "bg": "#F7F9FC",
+    "bg_dot": "#DCE3EE",
+    "surface": "#FFFFFF",
+    "surface_border": "rgba(15, 23, 42, 0.08)",
+    "text": "#0F172A",
+    "muted": "#64748B",
+    "accent": "#2563EB",
+    "accent_soft": "#EFF6FF",
+    "accent_text": "#1D4ED8",
+    "highlight": "rgba(253, 224, 71, 0.72)",
+    "subtitle_bg": "rgba(15, 23, 42, 0.92)",
+    "subtitle_text": "#FFFFFF",
+    "subtitle_em": "#60A5FA",
+    "demo_frame_bg": "#0F172A"
+  },
+  "typography": {
+    "font_family": "Pretendard",
+    "letter_spacing": "-0.03em",
+    "subtitle_size": 46
+  },
+  "scenes": [
+    "hook_stat_card",
+    "article_highlight",
+    "live_demo_frame",
+    "comparison_split",
+    "ending_cta"
+  ]
+}
