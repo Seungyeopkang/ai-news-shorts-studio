@@ -13,7 +13,7 @@
 
 ## 🏗️ System Architecture (Autonomous 6-Stage Pipeline)
 
-![AI News Shorts Studio — Autonomous Multi-Agent Pipeline](docs/images/pipeline_architecture.jpg)
+![AI News Shorts Studio — Autonomous Multi-Agent Pipeline](docs/images/pipeline_architecture.png)
 
 ### Cost-Aware 3-Tier LLM Routing
 에이전트 역할의 난이도에 따라 모델을 차등 배치해 일간 운영 비용을 최소화하면서 최종 품질(시각·팩트 검수)을 극대화했습니다.
