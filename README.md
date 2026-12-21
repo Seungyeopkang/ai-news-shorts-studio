@@ -1,4 +1,4 @@
-# ⚡ AI News Shorts Studio (`@ai.daily.trend` / `@ai_daily_trend`)
+# AI News Shorts Studio (`@ai.daily.trend`)
 
 > **Cost-Aware Multi-Agent Autonomous Content Pipeline**  
 > 매일 오전 06:40 KST, 4개의 병렬 AI 스카우트가 글로벌 AI 뉴스·데모·오픈소스를 수집해 **9:16 숏폼 영상(YouTube Shorts / Instagram Reels 이중 엔딩)**, **5장 매거진 카드뉴스(Instagram / Threads)**, **`.md` 자동 세팅 웹 가이드 허브**까지 무인 제작·QA·배포하는 멀티에이전트 스튜디오입니다.
