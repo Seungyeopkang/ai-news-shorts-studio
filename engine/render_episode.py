@@ -476,9 +476,26 @@ def build_scene_html(idx: int, ch: dict) -> tuple[str, str]:
               <div style="font-size:22px; font-weight:800; {lbl_col}">{esc(sp.get("label", ""))}</div>
               <div style="font-size:34px; font-weight:900; margin-top:4px; {val_col}">{esc(sp.get("value", ""))}</div>
             </div>"""
+        cap_img_uri = img_uri
+        if not has_img and has_vid and resolved:
+            try:
+                _poster_p = resolved.parent / f"{resolved.stem}_capture_poster.jpg"
+                if not _poster_p.exists():
+                    _cap = cv2.VideoCapture(str(resolved))
+                    _fc = int(_cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0)
+                    if _fc > 4:
+                        _cap.set(cv2.CAP_PROP_POS_FRAMES, max(1, _fc // 3))
+                    _ok, _fr = _cap.read()
+                    _cap.release()
+                    if _ok and _fr is not None:
+                        cv2.imwrite(str(_poster_p), _fr, [int(cv2.IMWRITE_JPEG_QUALITY), 92])
+                if _poster_p.exists():
+                    cap_img_uri = _poster_p.as_uri()
+            except Exception:
+                pass
         img_block = (
-            f'<img id="{sid}-img" src="{img_uri}" style="width:100%; height:100%; object-fit:cover; object-position:center top; transform-origin:center;" />'
-            if has_img
+            f'<img id="{sid}-img" src="{cap_img_uri}" style="width:100%; height:100%; object-fit:cover; object-position:center top; transform-origin:center;" />'
+            if cap_img_uri
             else (
                 f'<div style="width:100%; height:100%; background:linear-gradient(145deg, #0F172A 0%, #1E3A8A 62%, #1D4ED8 100%); '
                 f'display:flex; flex-direction:column; justify-content:space-between; padding:34px 36px; color:#FFFFFF;">'
@@ -536,9 +553,9 @@ def build_scene_html(idx: int, ch: dict) -> tuple[str, str]:
 
     if stype == "before_after":
         old_lbl = esc(ch.get("old_label", "기존"))
-        old_txt = esc(ch.get("old_text", ""))
+        old_txt = esc(ch.get("old_text", "")).replace("\n", "<br/>")
         new_lbl = esc(ch.get("new_label", "지금"))
-        new_txt = esc(ch.get("new_text", ""))
+        new_txt = esc(ch.get("new_text", "")).replace("\n", "<br/>")
         tip_l = esc(ch.get("tip_left", ""))
         tip_r = esc(ch.get("tip_right", ""))
         inner = f"""

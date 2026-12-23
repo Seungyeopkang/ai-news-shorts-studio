@@ -58,7 +58,17 @@ with open(PATHS["history_file"], "r", encoding="utf-8") as hf:
     HIST = json.load(hf)
 
 TODAY_STR = datetime.now().strftime("%Y-%m-%d")
-next_num = int(HIST.get("last_episode_num", 0)) + 1
+import re as _re_ep
+_max_ep = int(HIST.get("last_episode_num", 0))
+for _ep in HIST.get("episodes", []):
+    _m = _re_ep.match(r"^NEWS-(\d+)$", str(_ep.get("episode_id", "")))
+    if _m:
+        _max_ep = max(_max_ep, int(_m.group(1)))
+for _d in os.listdir(PATHS["ready_dir"]):
+    _m = _re_ep.match(r"^NEWS-(\d+)$", _d)
+    if _m and os.path.isfile(os.path.join(PATHS["ready_dir"], _d, "upload_status.json")):
+        _max_ep = max(_max_ep, int(_m.group(1)))
+next_num = _max_ep + 1
 EP_ID = f"NEWS-{next_num:03d}" if not OVERRIDE_TOPIC else f"TEST-{datetime.now().strftime('%H%M%S')}"
 recent_topics = []
 for ep in HIST.get("episodes", [])[-14:]:

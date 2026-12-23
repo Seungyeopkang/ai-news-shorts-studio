@@ -44,13 +44,17 @@
 
 ![5-Slide Editorial Magazine Carousel](docs/images/sample_carousel_5slides.png)
 
-### 3. 인스타그램 릴스 전용 커스텀 커버 & 웹 가이드 허브
+### 3. 인스타그램 릴스 전용 커스텀 커버
 <p align="center">
   <img src="docs/images/sample_reels_cover.png" alt="Instagram Reels Custom Cover" width="280" />
 </p>
 
 - **Reels Custom Cover:** 9:16 릴스 그리드 크롭에 최적화된 중앙 안전 영역 커버를 자동 생성해 `cover_url`로 첨부합니다.
-- **Web Guide Hub ([aidailytrend.vercel.app](https://aidailytrend.vercel.app/)):** 영상·카드뉴스에 다 담지 못한 원문 출처, 3줄 브리핑, 그리고 AI 에이전트에 바로 복붙해 세팅하는 실행형 **`.md` 자동 세팅 가이드**를 매일 자동 배포합니다.
+
+### 4. 자동 배포 웹 가이드 허브 ([aidailytrend.vercel.app](https://aidailytrend.vercel.app/))
+> 영상·카드뉴스에 다 담지 못한 원문 출처, 3줄 브리핑, 그리고 Claude Code · Cursor · ChatGPT에 **1클릭 복붙으로 바로 세팅하는 실행형 `.md` 가이드**를 매일 자동으로 갱신·배포합니다.
+
+![AI Daily Trend Web Guide Hub & 1-Click Setup Modal](docs/images/sample_web_hub.png)
 
 ---
 

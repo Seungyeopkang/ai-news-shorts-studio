@@ -1,5 +1,5 @@
 {
-  "last_episode_num": 21,
+  "last_episode_num": 24,
   "episodes": [
     {
       "episode_id": "NEWS-001",
@@ -293,6 +293,34 @@
       "source_url": "https://dev.meta.ai/blog/muse-glimmer-1-5-pushing-the-frontier-of-local-agentic-models/",
       "route": "A_demo_hybrid",
       "qa_score": 8.5
+    },
+    {
+      "episode_id": "NEWS-023",
+      "date": "2026-12-22",
+      "tier": 4,
+      "topic": "API 비용 0원, 일레븐랩스 대체하는 13.1만 스타 무료 로컬 AI 성우·더빙·작곡 툴 'VoiceStudio' v0.6.2",
+      "carousel_topics": [
+        "Anthropic 공식 체인지로그 클로드 5.6 & 말로 만드는 3D Builds",
+        "OpenAI 공식 블로그 오픈AI 'GPT-Ada', 말로 CPU·3D 씬 제작",
+        "GitHub 공식 저장소 (3.5만+ 스타) 블렌더 없이 1.7MB로 3D 도면 뽑는 MCP 'Sculta'"
+      ],
+      "source_url": "https://github.com/debpalash/VoiceStudio",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.5
+    },
+    {
+      "episode_id": "NEWS-024",
+      "date": "2026-12-23",
+      "tier": 1,
+      "topic": "메타 'Muse Network' & 'Spaces' 공식 출시 — 내 AI와 친구 AI가 직접 대화해 약속·여행 일정 자동 조율",
+      "carousel_topics": [
+        "로봇 400대 24시간 설거지, 5분마다 뇌 업뎃",
+        "폰 한 손으로 클라우드 AI 에이전트 원격 지휘",
+        "엔비디아 무료 안전 PC 조작 AI 'NOCA'"
+      ],
+      "source_url": "https://ai.meta.com/muse/",
+      "route": "A_demo_hybrid",
+      "qa_score": 8.6
     }
   ]
 }
